@@ -12,7 +12,7 @@ app.use(express.static('public'));
 // Routes
 app.use('/api/auth', require('./routes/authRoutes'));
 app.use('/api/events', require('./routes/eventRoutes'));
-// app.use('/api/registrations', require('./routes/registrationRoutes'));
+app.use('/api/registrations', require('./routes/registrationRoutes'));
 
 // 404 handler
 app.use((req, res) => {
