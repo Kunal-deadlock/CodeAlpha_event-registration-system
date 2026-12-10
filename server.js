@@ -19,6 +19,9 @@ app.use((req, res) => {
   res.status(404).json({ error: 'Route not found' });
 });
 
+// Global error handler
+app.use(require('./middleware/errorMiddleware'));
+
 // Only connect DB and listen when run directly (not when required by tests)
 if (require.main === module) {
   const connectDB = require('./config/db');
