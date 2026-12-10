@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bookings - EventHub</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <div class="nav-brand">
+        <a href="/index.html" style="text-decoration:none;color:#2563eb;font-size:1.25rem;font-weight:700;">EventHub</a>
+      </div>
+      <nav class="nav-links">
+        <div id="authLinks">
+          <a href="/login.html">Login</a>
+          <a href="/register.html">Register</a>
+        </div>
+        <div id="userLinks" style="display:none;">
+          <a href="/dashboard.html">My Bookings</a>
+          <a href="/create-event.html">Create Event</a>
+          <a href="#" id="logoutBtn">Logout</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>My Bookings</h2>
+      <div id="emptyRegistrations" class="empty-state" style="display:none;">
+        <p>You haven't registered for any events yet.</p>
+        <a href="/index.html" class="btn">Browse Events</a>
+      </div>
+      <table class="dashboard-table" id="registrationsTable">
+        <thead>
+          <tr>
+            <th>Event</th>
+            <th>Date</th>
+            <th>Location</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="registrationsTbody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

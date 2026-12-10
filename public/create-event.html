@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Event - EventHub</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <div class="nav-brand">
+        <a href="/index.html" style="text-decoration:none;color:#2563eb;font-size:1.25rem;font-weight:700;">EventHub</a>
+      </div>
+      <nav class="nav-links">
+        <div id="authLinks">
+          <a href="/login.html">Login</a>
+          <a href="/register.html">Register</a>
+        </div>
+        <div id="userLinks" style="display:none;">
+          <a href="/dashboard.html">My Bookings</a>
+          <a href="/create-event.html">Create Event</a>
+          <a href="#" id="logoutBtn">Logout</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>Create New Event</h2>
+      <div id="createEventError" class="error-message" style="display:none;"></div>
+      <div id="createEventSuccess" class="success-message" style="display:none;"></div>
+      <form id="createEventForm">
+        <div class="form-group">
+          <label for="eventTitle">Event Title</label>
+          <input type="text" id="eventTitle" required placeholder="Tech Conference 2027">
+        </div>
+        <div class="form-group">
+          <label for="eventDescription">Description</label>
+          <textarea id="eventDescription" required rows="4" placeholder="Describe your event..."></textarea>
+        </div>
+        <div class="form-group">
+          <label for="eventDate">Date & Time</label>
+          <input type="datetime-local" id="eventDate" required>
+        </div>
+        <div class="form-group">
+          <label for="eventLocation">Location</label>
+          <input type="text" id="eventLocation" required placeholder="Online or venue name">
+        </div>
+        <div class="form-group">
+          <label for="eventCapacity">Capacity</label>
+          <input type="number" id="eventCapacity" required min="1" placeholder="50">
+        </div>
+        <div class="form-group">
+          <label for="eventPrice">Price ($)</label>
+          <input type="number" id="eventPrice" min="0" placeholder="0">
+        </div>
+        <button type="submit" class="btn" style="width:100%;">Create Event</button>
+      </form>
+      <p style="margin-top:1rem;text-align:center;">
+        <a href="/index.html" class="btn btn-outline">Back to Events</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
